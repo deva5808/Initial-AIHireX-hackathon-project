@@ -1,0 +1,1 @@
+"""AIHireX FastAPI package."""
